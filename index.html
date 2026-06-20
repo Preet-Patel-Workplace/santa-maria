@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santa Maria Senior Citizens Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-cross">✦</span>
+        <span>Santa Maria</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about">Who We Are</a></li>
+        <li><a href="#living">Living Here</a></li>
+        <li><a href="#spiritual">Spiritual Care</a></li>
+        <li><a href="#insights">Insights</a></li>
+        <li><a href="#give">Ways to Give</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#give" class="btn btn--gold">Donate Now</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#about">Who We Are</a>
+      <a href="#living">Living Here</a>
+      <a href="#spiritual">Spiritual Care</a>
+      <a href="#insights">Insights</a>
+      <a href="#give">Ways to Give</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-orb hero__bg-orb--1"></div>
+    <div class="hero__bg-orb hero__bg-orb--2"></div>
+    <div class="hero__bg-orb hero__bg-orb--3"></div>
+
+    <div class="hero__content">
+      <div class="hero__left">
+        <span class="hero__eyebrow">Regina, Saskatchewan · Since 1964</span>
+        <h1 class="hero__headline">
+          Where Faith<br/>
+          <em>Meets Care</em>
+        </h1>
+        <p class="hero__sub">A life-giving community where every resident is honored, loved, and affirmed — inspired by the spirit of St. Anthony of Padua.</p>
+        <div class="hero__ctas">
+          <a href="#living" class="btn btn--plum">Explore Life Here</a>
+          <a href="#contact" class="btn btn--outline">Book a Tour</a>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="hero__card-stack">
+          <div class="hero__card hero__card--back"></div>
+          <div class="hero__card hero__card--mid"></div>
+          <div class="hero__card hero__card--front">
+            <div class="hero__card-inner">
+              <div class="hero__card-cross">✦</div>
+              <blockquote class="hero__quote">
+                "Actions speak louder than words; let your words teach and your actions speak."
+              </blockquote>
+              <cite class="hero__cite">— St. Anthony of Padua</cite>
+              <div class="hero__card-divider"></div>
+              <div class="hero__card-stats">
+                <div class="hero__stat">
+                  <span class="hero__stat-num">60+</span>
+                  <span class="hero__stat-label">Years of Service</span>
+                </div>
+                <div class="hero__stat">
+                  <span class="hero__stat-num">4</span>
+                  <span class="hero__stat-label">Care Units</span>
+                </div>
+                <div class="hero__stat">
+                  <span class="hero__stat-num">100%</span>
+                  <span class="hero__stat-label">Resident Centered</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- VISION & MISSION -->
+  <section class="vm" id="about">
+    <div class="vm__inner">
+      <div class="vm__block vm__block--vision reveal">
+        <span class="vm__label">Our Vision</span>
+        <h2 class="vm__heading">A Life-Giving Community of Care</h2>
+        <p class="vm__text">A place where faith and hope are not just values — they are lived every single day, in every interaction, in every room, and in every heart that calls Santa Maria home.</p>
+      </div>
+      <div class="vm__block vm__block--mission reveal">
+        <span class="vm__label">Our Mission</span>
+        <h2 class="vm__heading">Quality, Compassionate & Holistic Care</h2>
+        <p class="vm__text">Inspired by the life and ministry of Jesus and in the tradition of the Catholic Church, we are committed to providing quality, compassionate, and holistic resident and family centered care where life is honored and affirmed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE VALUES -->
+  <section class="values" id="values">
+    <div class="values__inner">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">What We Stand For</span>
+        <h2 class="section-title">Our Core Values</h2>
+      </div>
+      <div class="values__grid">
+        <div class="value-card reveal" style="--delay:0s">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.5"/><path d="M20 10 L20 30 M10 20 L30 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="value-card__title">Respect</h3>
+          <p class="value-card__text">We acknowledge that every person is made in the image and likeness of God and possesses an inherent dignity.</p>
+        </div>
+        <div class="value-card reveal" style="--delay:0.1s">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.5"/><path d="M20 28 C20 28 10 22 10 15 C10 11 14 9 17 10 C18.5 10.5 20 12 20 12 C20 12 21.5 10.5 23 10 C26 9 30 11 30 15 C30 22 20 28 20 28Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="value-card__title">Compassion</h3>
+          <p class="value-card__text">We offer a healing presence with gentleness, patience and kindness recognizing the uniqueness of each person.</p>
+        </div>
+        <div class="value-card reveal" style="--delay:0.2s">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.5"/><polygon points="20,8 22,16 30,16 24,21 26,29 20,24 14,29 16,21 10,16 18,16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="value-card__title">Spirituality</h3>
+          <p class="value-card__text">We provide a home where individuals can live out their life-giving spirituality in a supportive environment.</p>
+        </div>
+        <div class="value-card reveal" style="--delay:0.3s">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.5"/><path d="M14 14 L26 14 L26 28 L20 24 L14 28 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="value-card__title">Hospitality</h3>
+          <p class="value-card__text">We nurture caring relationships within a warm, welcoming and generous environment where everyone belongs.</p>
+        </div>
+        <div class="value-card reveal" style="--delay:0.4s">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.5"/><path d="M13 20 L18 25 L27 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="value-card__title">Quality</h3>
+          <p class="value-card__text">We are committed to excellence in every aspect of care, ensuring the highest standard for residents and families.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS / STATS -->
+  <section class="insights" id="insights">
+    <div class="insights__bg-shape"></div>
+    <div class="insights__inner">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" style="color:#C9A84C">By the Numbers</span>
+        <h2 class="section-title" style="color:#fff">Life at Santa Maria</h2>
+        <p style="color:rgba(255,255,255,0.7);max-width:500px;margin:0 auto">Decades of devoted care, measured in moments that matter.</p>
+      </div>
+      <div class="insights__grid">
+        <div class="insight-card reveal glass-card" style="--delay:0s">
+          <div class="insight-card__num">60+</div>
+          <div class="insight-card__label">Years Serving Regina</div>
+          <div class="insight-card__desc">Proudly rooted in Saskatchewan since 1964</div>
+        </div>
+        <div class="insight-card reveal glass-card" style="--delay:0.1s">
+          <div class="insight-card__num">4</div>
+          <div class="insight-card__label">Specialized Care Units</div>
+          <div class="insight-card__desc">Each unit designed for comfort and independence</div>
+        </div>
+        <div class="insight-card reveal glass-card" style="--delay:0.2s">
+          <div class="insight-card__num">5</div>
+          <div class="insight-card__label">Core Values in Action</div>
+          <div class="insight-card__desc">Respect, Compassion, Spirituality, Hospitality, Quality</div>
+        </div>
+        <div class="insight-card reveal glass-card" style="--delay:0.3s">
+          <div class="insight-card__num">2019</div>
+          <div class="insight-card__label">Sensory Room Completed</div>
+          <div class="insight-card__desc">Donor-funded innovation improving resident wellness</div>
+        </div>
+        <div class="insight-card reveal glass-card" style="--delay:0.4s">
+          <div class="insight-card__num">24/7</div>
+          <div class="insight-card__label">Spiritual Care Available</div>
+          <div class="insight-card__desc">Faith-centered support for residents and families</div>
+        </div>
+        <div class="insight-card reveal glass-card" style="--delay:0.5s">
+          <div class="insight-card__num">∞</div>
+          <div class="insight-card__label">Dignity Honored</div>
+          <div class="insight-card__desc">Every resident treated as made in the image of God</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVING HERE -->
+  <section class="living" id="living">
+    <div class="living__inner">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Life Here</span>
+        <h2 class="section-title">Living at Santa Maria</h2>
+      </div>
+      <div class="living__grid">
+        <div class="living-feature reveal" style="--delay:0s">
+          <div class="living-feature__num">01</div>
+          <h3 class="living-feature__title">Home-Like Comfort</h3>
+          <p class="living-feature__text">Our care units are being continuously refreshed to modernize décor and improve functionality — because your home deserves to feel like one.</p>
+        </div>
+        <div class="living-feature reveal" style="--delay:0.15s">
+          <div class="living-feature__num">02</div>
+          <h3 class="living-feature__title">Family-Centered Care</h3>
+          <p class="living-feature__text">We believe care extends beyond the resident. Families are partners in the journey, welcomed and supported at every step.</p>
+        </div>
+        <div class="living-feature reveal" style="--delay:0.3s">
+          <div class="living-feature__num">03</div>
+          <h3 class="living-feature__title">Spiritual Programs</h3>
+          <p class="living-feature__text">Daily spiritual programs, chaplaincy, and community rituals keep faith alive — a cornerstone of life at Santa Maria.</p>
+        </div>
+        <div class="living-feature reveal" style="--delay:0.45s">
+          <div class="living-feature__num">04</div>
+          <h3 class="living-feature__title">Sensory Wellness</h3>
+          <p class="living-feature__text">Our Sensory Room, completed in 2019 through generous donor support, offers therapeutic experiences for cognitive and emotional wellbeing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPIRITUAL CARE -->
+  <section class="spiritual" id="spiritual">
+    <div class="spiritual__inner">
+      <div class="spiritual__text reveal">
+        <span class="section-eyebrow" style="color:#C9A84C">Faith & Soul</span>
+        <h2 class="section-title" style="color:#fff;text-align:left">Spiritual Care<br/>at the Heart of It All</h2>
+        <p style="color:rgba(255,255,255,0.75);line-height:1.8;margin-top:1.5rem">Inspired by the Catholic tradition, our Spiritual Care Advisor walks alongside residents and families — offering prayer, presence, and peace. The position exists entirely because of the generosity of our donors.</p>
+        <a href="#give" class="btn btn--gold" style="margin-top:2rem;display:inline-block">Support Spiritual Care</a>
+      </div>
+      <div class="spiritual__quotes reveal">
+        <div class="spiritual__quote-card glass-card">
+          <div class="spiritual__quote-icon">✦</div>
+          <p>"A life-giving community of care where faith and hope are affirmed."</p>
+          <cite>— Santa Maria Vision</cite>
+        </div>
+        <div class="spiritual__quote-card glass-card" style="margin-top:1.5rem;margin-left:2rem">
+          <div class="spiritual__quote-icon">✦</div>
+          <p>"Inspired by the life and ministry of Jesus, we honor every life."</p>
+          <cite>— Santa Maria Mission</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAYS TO GIVE / BUILDING FOR TOMORROW -->
+  <section class="give" id="give">
+    <div class="give__inner">
+      <div class="give__left reveal">
+        <span class="section-eyebrow">Building for Tomorrow</span>
+        <h2 class="section-title" style="text-align:left">Your Generosity<br/>Changes Lives</h2>
+        <p class="give__text">Santa Maria Foundation is a registered charity accepting donations to assist in fulfilling our Mission. Many programs that transform lives — our Spiritual Care Advisor, our Sensory Room — exist solely because of donors like you.</p>
+        <p class="give__text">Currently, the Foundation is raising funds to refresh each care unit to modernize décor, improve functionality, and make it look more home-like.</p>
+        <div class="give__charity">
+          <span>Registered Charity Number:</span>
+          <strong>83899 8243 RR0001</strong>
+        </div>
+        <div class="give__ctas">
+          <a href="tel:6396257100" class="btn btn--plum">Call to Donate</a>
+          <a href="#contact" class="btn btn--outline">Planned Giving</a>
+        </div>
+      </div>
+      <div class="give__right reveal">
+        <div class="give-options">
+          <div class="give-option glass-card">
+            <div class="give-option__icon">🙏</div>
+            <h4>General Donation</h4>
+            <p>Support daily resident care and community programs.</p>
+          </div>
+          <div class="give-option glass-card">
+            <div class="give-option__icon">🏛️</div>
+            <h4>Capital Projects</h4>
+            <p>Help modernize care units and improve facilities.</p>
+          </div>
+          <div class="give-option glass-card">
+            <div class="give-option__icon">✨</div>
+            <h4>Planned Giving</h4>
+            <p>Leave a legacy through estate and planned gifts.</p>
+          </div>
+          <div class="give-option glass-card">
+            <div class="give-option__icon">👥</div>
+            <h4>Group & Corporate</h4>
+            <p>Partner with us as an organization or business.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Get in Touch</span>
+        <h2 class="section-title">We'd Love to Hear From You</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact-card reveal glass-card" style="--delay:0s">
+          <div class="contact-card__icon">📍</div>
+          <h4>Visit Us</h4>
+          <p>4215 Regina Avenue<br/>Regina, Saskatchewan<br/>S4S 0J5</p>
+        </div>
+        <div class="contact-card reveal glass-card" style="--delay:0.15s">
+          <div class="contact-card__icon">📞</div>
+          <h4>Call Us</h4>
+          <p><a href="tel:6396257100">(639) 625-7100</a></p>
+          <p style="font-size:0.85rem;color:#999;margin-top:0.5rem">Mon–Fri, 8:30 AM – 4:30 PM<br/>(Except statutory holidays)</p>
+        </div>
+        <div class="contact-card reveal glass-card" style="--delay:0.3s">
+          <div class="contact-card__icon">💌</div>
+          <h4>Plan a Visit</h4>
+          <p>Tour our facility and meet our team. Reach out to schedule a personal visit.</p>
+          <a href="tel:6396257100" class="btn btn--gold" style="margin-top:1rem;display:inline-block;font-size:0.85rem">Book a Tour</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__cross">✦</span>
+        <span class="footer__name">Santa Maria<br/>Senior Citizens Home</span>
+      </div>
+      <div class="footer__links">
+        <a href="#about">Who We Are</a>
+        <a href="#living">Living Here</a>
+        <a href="#spiritual">Spiritual Care</a>
+        <a href="#give">Ways to Give</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+      <div class="footer__info">
+        <p>4215 Regina Avenue, Regina, SK S4S 0J5</p>
+        <p>(639) 625-7100</p>
+        <p>Registered Charity: 83899 8243 RR0001</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Santa Maria Senior Citizens Home. All rights reserved. Inspired by faith, driven by care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
